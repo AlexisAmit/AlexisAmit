@@ -2,19 +2,14 @@
   "version": 1,
   "login": "AlexisAmit",
   "fur": "brown",
-  "mood": "stars",
+  "mood": "chill",
   "streak": 0,
-  "updatedAt": "2026-12-04T06:43:37.107Z",
+  "updatedAt": "2026-12-05T07:59:51.571Z",
   "seen": {
     "stars": 1,
     "followers": 0
   },
-  "recent": {
-    "stars": {
-      "at": "2026-12-04T06:43:37.107Z",
-      "n": 1
-    }
-  },
+  "recent": {},
   "fish": {
     "total": 1,
     "feeders": {
